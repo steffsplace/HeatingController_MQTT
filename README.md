@@ -3,9 +3,8 @@
 Version 3.2 Written by Steff Eberle GBS St. Gallen August 20ieth 2025
 
 ## Context
-This project is part of the Open Physics Lab index:
-https://github.com/<your-user>/open-physics-lab
 
+This project is part of the [Open Physics Lab](https://github.com/steffsplace/open-physics-lab) index.
 
 Implementation for the Arduino Machine Control Board on the Portenta H7 M7core
 
