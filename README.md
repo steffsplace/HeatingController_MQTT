@@ -2,6 +2,11 @@
 /*
 Version 3.2 Written by Steff Eberle GBS St. Gallen August 20ieth 2025
 
+## Context
+This project is part of the Open Physics Lab index:
+https://github.com/<your-user>/open-physics-lab
+
+
 Implementation for the Arduino Machine Control Board on the Portenta H7 M7core
 
 The current version of this Temperature control unit is capable of:
